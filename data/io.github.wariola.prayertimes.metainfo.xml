@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.wariola.prayertimes</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Waktu Solat</name>
+  <name xml:lang="en">Muslim Prayer Times</name>
+  <summary>Offline Muslim prayer times, StandBy clock, and Qibla compass</summary>
+  <summary xml:lang="ms">Jadual waktu solat luar talian, jam StandBy dan kompas kiblat</summary>
+  <developer id="io.github.wariola">
+    <name>wariola</name>
+  </developer>
+  <description>
+    <p>
+      Waktu Solat is a native GTK4 and Libadwaita Linux port of the Android Prayer Times Widget v1.8.1.
+      All astronomical prayer schedules, Hijri dates, and great-circle Qibla calculations run 100%
+      offline with no telemetry or network permission required.
+    </p>
+    <ul>
+      <li>14 themes including Boston Celtics, Xiaomi HyperOS, Ubuntu, Fedora, Samsung One UI, OPPO ColorOS, Vivo OriginOS, HONOR MagicOS, IBM Carbon, Liquid Glass, Auni Izzah, Manchester United, Dynamic System Accent, and Umar Pasha (5x7 dot-matrix clock)</li>
+      <li>7 bundled SIL Open Font License 1.1 variable fonts</li>
+      <li>8 calculation conventions (JAKIM default with ihtiyat offsets, MUIS, MWL, ISNA, Egypt, Umm Al-Qura, Karachi, Diyanet)</li>
+      <li>Compact draggable desktop widget mode, StandBy desk clock with Night Red mode and OLED burn-in shift, and Cairo Qibla bearing dial</li>
+      <li>Native freedesktop notifications with two-tone message chime and XDG Location/Background Portal support</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.wariola.prayertimes.desktop</launchable>
+  <url type="homepage">https://github.com/wariola/WaktuSolat-Linux</url>
+  <url type="bugtracker">https://github.com/wariola/WaktuSolat-Linux/issues</url>
+  <url type="vcs-browser">https://github.com/wariola/WaktuSolat-Linux</url>
+  <content_rating type="oars-1.1" />
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <recommends>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </recommends>
+  <releases>
+    <release version="1.8.1" date="2026-12-25">
+      <description>
+        <p>Initial native Linux GTK4/Libadwaita Flatpak release matching Android v1.8.1.</p>
+      </description>
+    </release>
+  </releases>
+</component>

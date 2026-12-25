@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""Launcher entrypoint for installed Waktu Solat Flatpak / Meson builds."""
+
+import os
+import sys
+
+PKGDATADIR = "@PKGDATADIR@"
+FONTDIR = "@FONTDIR@"
+
+os.environ.setdefault("WAKTU_SOLAT_FONT_DIR", FONTDIR)
+if PKGDATADIR not in sys.path:
+    sys.path.insert(0, PKGDATADIR)
+
+from waktu_solat.application import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

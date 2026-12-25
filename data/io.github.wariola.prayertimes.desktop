@@ -1,0 +1,30 @@
+[Desktop Entry]
+Type=Application
+Name=Waktu Solat
+Name[en]=Muslim Prayer Times
+GenericName=Prayer Times
+GenericName[ms]=Jadual Waktu Solat
+Comment=Offline Muslim prayer times, StandBy clock, and Qibla compass
+Comment[ms]=Jadual waktu solat luar talian, jam StandBy dan kompas kiblat
+Exec=waktu-solat
+Icon=io.github.wariola.prayertimes
+Terminal=false
+Categories=Utility;Clock;GTK;
+Keywords=prayer;solat;islam;muslim;qibla;kiblat;jakim;hijri;standby;widget;
+StartupNotify=true
+Actions=widget;qibla;standby;
+
+[Desktop Action widget]
+Name=Compact Widget Mode
+Name[ms]=Mod Widget Ringkas
+Exec=waktu-solat --widget
+
+[Desktop Action qibla]
+Name=Qibla Compass
+Name[ms]=Kompas Kiblat
+Exec=waktu-solat --qibla
+
+[Desktop Action standby]
+Name=StandBy Desk Clock
+Name[ms]=Jam Meja StandBy
+Exec=waktu-solat --standby
